@@ -1,0 +1,18 @@
+# Compiled application and local preferences
+app/bin/
+app/data/
+app/design/
+app/src/bin/
+app/src/obj/
+app/src/tools/
+
+# Release staging, archives and local test runs
+artifacts/
+
+# Editor and OS files
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
